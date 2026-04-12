@@ -1,6 +1,6 @@
 # 🧠 Student Depression Dataset — Data Preprocessing & Insight Analysis
 
-> **ACM SIGKDD R&D Wing — Recruitment Task | Option 1 (1st Year)**  
+ 
 > **Author:** Aadish Jain · `RA2511056010151`
 
 ---
@@ -251,4 +251,4 @@ Conclusions were drawn directly from the visualizations and summarized as data-b
 
 ---
 
-*This project was completed as part of the ACM SIGKDD R&D Wing recruitment process.*
+
