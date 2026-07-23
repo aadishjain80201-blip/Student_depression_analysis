@@ -1,7 +1,7 @@
 # 🧠 Student Depression Dataset — Data Preprocessing & Insight Analysis
 
  
-> **Author:** Aadish Jain · `RA2511056010151`
+> **Author:** Aadish Jain ·
 
 ---
 
